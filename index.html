@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Suspect</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: #0a0000;
+      color: white;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    /* image wrapper with feathered edges on all sides */
+    .suspect-wrapper {
+      width: 250px;
+      border-radius: 1rem;
+      overflow: hidden;
+
+      /* fade edges on all sides */
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, white 15%, white 85%, transparent 100%),
+                           linear-gradient(to bottom, transparent 0%, white 15%, white 85%, transparent 100%);
+      -webkit-mask-composite: intersect;
+      mask-image: linear-gradient(to right, transparent 0%, white 15%, white 85%, transparent 100%),
+                  linear-gradient(to bottom, transparent 0%, white 15%, white 85%, transparent 100%);
+      mask-composite: intersect;
+
+      filter: drop-shadow(0 0 35px #3a5109);
+    }
+
+    .suspect-wrapper img {
+      width: 100%;
+      display: block;
+    }
+
+    .glass-button {
+      margin-top: 20px;
+      padding: 12px 24px;
+      font-size: 1.1rem;
+      background: #3a5109;
+      border: 1px solid #bd99ff;
+      border-radius: 12px;
+      color: #000;
+      text-transform: uppercase;
+      text-decoration: none;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px #9966ff, 0 0 10px #9966ff inset;
+      transition: all 0.3s ease;
+    }
+
+    .glass-button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  font-family: 'Palatino Linotype', Palatino, serif; /* <-- added */
+  background: #3a5109;
+  border: 1px solid #bd99ff;
+  border-radius: 12px;
+  color: #000;
+  text-transform: uppercase;
+  text-decoration: none;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px #9966ff, 0 0 10px #9966ff inset;
+  transition: all 0.3s ease;
+}
+
+    .hidden-message {
+      color: #0a0000;
+      user-select: text;
+      width: 300px;
+      text-align: center;
+      margin-top: 80px;
+      font-family: 'Brush Script MT', cursive;
+      font-size: 1.3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="suspect-wrapper">
+    <img src="https://i.postimg.cc/y87Hcr5y/Suspect.png" alt="(Not So) Slim Shady" />
+  </div>
+
+  <a class="glass-button" href="https://youtube.com/@SkorpionKidOfficial" target="_blank">Learn More</a>
+
+  <p class="hidden-message">
+    (Not So) Slim Shady is just the half of it..
+  </p>
+
+</body>
+</html>
